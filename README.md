@@ -1,5 +1,7 @@
 # DDoS detection from sampled traffic with a few kilobytes of state
 
+[![tests](https://github.com/solomonriaz/ddos-sketch-detection/actions/workflows/tests.yml/badge.svg)](https://github.com/solomonriaz/ddos-sketch-detection/actions/workflows/tests.yml)
+
 An edge network sees attacks only through sampled packets, and it has to answer two questions every second: *is something wrong*, and *who is being hit*. The second question needs per-destination state, which grows with the address space. Streaming sketches keep that state at a fixed size. This repo measures what the size costs:
 
 - **detection**: was the attack flagged, and how fast;
